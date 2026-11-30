@@ -8,6 +8,9 @@ built. These docs record what it is meant to do.
 | --- | --- | --- |
 | API health endpoint | `apps/api` | [api-health.md](api-health.md) |
 | API status page | `apps/web` | [api-status-page.md](api-status-page.md) |
+| API configuration | `apps/api` | [api-configuration.md](api-configuration.md) |
+| API database access | `apps/api` | [api-database.md](api-database.md) |
+| API request logging | `apps/api` | [api-request-logging.md](api-request-logging.md) |
 
 ## When to write or update one
 

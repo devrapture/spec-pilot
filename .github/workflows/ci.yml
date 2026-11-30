@@ -16,8 +16,8 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
-# No env vars or secrets: the apps only read API_HOST, API_PORT and API_URL,
-# and all three have defaults in code.
+# No env vars or secrets: lint, type-check, the unit tests and the build never
+# connect to PostgreSQL. DATABASE_URL is only validated when the API starts.
 jobs:
   check:
     name: Lint, type-check and build
@@ -40,6 +40,9 @@ jobs:
 
       - name: Type-check
         run: pnpm typecheck
+
+      - name: Test
+        run: pnpm test
 
       - name: Build
         run: pnpm build
