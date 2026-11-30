@@ -30,7 +30,7 @@ jobs:
 
       # The checker has no dependencies, so there is no install step.
       - name: Test the checker
-        run: node --test scripts/
+        run: node --test scripts/check-pr.test.mjs
 
       - name: Check the description
         env:
