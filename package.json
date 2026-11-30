@@ -13,7 +13,9 @@
     "start": "turbo run start",
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
-    "format": "biome format --write ."
+    "format": "biome format --write .",
+    "check:pr": "node scripts/check-pr.mjs",
+    "test:pr-check": "node --test scripts/"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.8",

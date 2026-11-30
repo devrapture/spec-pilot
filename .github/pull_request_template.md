@@ -26,6 +26,11 @@
 
 ## Documentation
 
+<!-- Tick one of the first two boxes when the pull request changes app code
+     under apps/*/src/. Keep the reason on the same line as "Reason:". -->
+
+- [ ] I added or updated the matching feature doc in `docs/features/`.
+- [ ] No feature doc change is needed. Reason:
 - [ ] I updated the README for new environment variables, scripts or setup
       steps, or none were needed.
 
@@ -33,3 +38,6 @@
 
 <!-- Name new dependencies, environment variables, API changes, deployment
      effects or follow-up work. Write "None" if there is none. -->
+
+<!-- The PR check workflow checks this description. Editing it re-runs the
+     check. See CONTRIBUTING.md. -->

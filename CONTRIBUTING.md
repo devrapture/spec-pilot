@@ -27,6 +27,40 @@ file. Never commit `.env` files or credentials.
   `INCONCLUSIVE` for anything you could not verify, such as a user flow you did
   not run.
 
+### PR check
+
+The [PR check workflow](.github/workflows/pr-check.yml) reads the pull request
+description and fails when:
+
+- a section from the template is missing, or a prose section (What changed,
+  Why, Verification, Risk and follow-up) is empty. HTML comments do not count
+  as content.
+- a Scope box or the README box is not ticked.
+- a Checks box is not ticked and Verification does not say `INCONCLUSIVE`.
+- the pull request changes app code under `apps/*/src/` without changing a
+  feature doc, and the "No feature doc change is needed" box is not ticked with
+  a reason.
+- the feature doc box is ticked but no feature doc changed.
+
+Editing the description re-runs the check. Dependabot pull requests skip it.
+To check a description before you open the pull request, save it to a file
+and run:
+
+```sh
+node scripts/check-pr.mjs --body-file pr.md
+```
+
+The checker's own tests run with `pnpm test:pr-check`.
+
+## Feature docs
+
+[`docs/features/`](docs/features/README.md) holds one doc per feature,
+describing how it behaves, how it fails and how to check it by hand. When a
+pull request adds or changes behavior, update the matching doc in the same
+pull request. For a new feature, copy
+[`docs/features/_template.md`](docs/features/_template.md) and add it to the
+index.
+
 ## Checks
 
 CI runs these on every pull request. Run them before you push:
