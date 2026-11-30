@@ -1,6 +1,13 @@
 packages:
   - apps/*
 
+# Install scripts that are not needed: esbuild (via drizzle-kit) and
+# @parcel/watcher (via Jest) ship prebuilt binaries in platform packages.
+# Explicitly denied so `pnpm install` does not stop on them in CI.
+allowBuilds:
+  '@parcel/watcher': false
+  esbuild: false
+
 # Patched releases for advisories reached only through dev tools
 # (drizzle-kit's legacy esbuild loader, and Jest's glob/minimatch).
 # Remove an entry once its parent package ships the fix itself.
