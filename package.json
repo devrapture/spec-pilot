@@ -1,0 +1,18 @@
+{
+  "name": "spec-pilot",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": "^24.15.0 || >=26.0.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "start": "turbo run start"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.13"
+  }
+}
