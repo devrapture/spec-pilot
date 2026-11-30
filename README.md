@@ -43,3 +43,7 @@ Set environment variables in your shell before running a command.
 | `PORT` | Production web server port | `3000` |
 
 For example, to move the API to port 4001, run `API_PORT=4001 API_URL=http://127.0.0.1:4001 pnpm dev`.
+
+## Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. Run `pnpm lint`, `pnpm typecheck` and `pnpm build` before you push; `pnpm lint:fix` fixes formatting. Feature behavior is documented in [docs/features/](docs/features/README.md).
